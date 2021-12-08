@@ -1,3 +1,15 @@
 # Functions
 
-All The Functions in the Cookie programming language
+## out 
+
+### usage
+
+`out <text>`
+
+### example
+
+`out Hello World!`
+
+### result
+
+Hello World
